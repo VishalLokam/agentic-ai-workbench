@@ -3,20 +3,23 @@ variable "subscription_id" {
   type        = string
 }
 
-variable "github_token" {
-  description = "GitHub personal access token with permission to manage Actions secrets in the repository"
-  type        = string
-  sensitive   = true
-  ephemeral   = true
-}
-
-variable "github_owner" {
+variable "github_owner_name" {
   description = "GitHub username that owns the personal repository"
   type        = string
 }
 
-variable "repository_name" {
+variable "github_owner_id" {
+  description = "Id of GitHub username that owns the personal repository"
+  type        = string
+}
+
+variable "github_repo_name" {
   description = "Name of the github repository"
+  type        = string
+}
+
+variable "github_repo_id" {
+  description = "Id of the github repository"
   type        = string
 }
 

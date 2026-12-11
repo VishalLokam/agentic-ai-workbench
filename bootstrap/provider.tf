@@ -1,18 +1,14 @@
 terraform {
-  required_version = ">= 1.10.0"
+  required_version = ">= 1.17.0"
 
   required_providers {
     azurerm = {
       source  = "hashicorp/azurerm"
-      version = ">=4.16.0"
+      version = ">=5.0.0"
     }
     azuread = {
       source  = "hashicorp/azuread"
-      version = ">=3.1.0"
-    }
-    github = {
-      source  = "integrations/github"
-      version = ">=6.5.0"
+      version = ">=3.0.0"
     }
   }
 }
@@ -24,9 +20,4 @@ provider "azurerm" {
 }
 
 provider "azuread" {
-}
-
-provider "github" {
-  token = var.github_token
-  owner = var.github_owner
 }
